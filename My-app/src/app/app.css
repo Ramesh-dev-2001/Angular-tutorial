@@ -1,0 +1,8 @@
+.mouse-hover{
+    height: 10px;
+    width: 10px;
+    color:yellow;
+    border: 1px solid black;
+    padding:20px;
+    background-color: red;
+}
